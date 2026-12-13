@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Accidental duplicate directory
+vectorestore/
